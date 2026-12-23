@@ -1,5 +1,5 @@
     @font-face {
-      font-family: 'Kalpurush';
+      font-family: 'SolaimanLipi';
       src: url('https://raw.githubusercontent.com/junaedsomrat/junaedsomrat.github.io/refs/heads/main/assets/SolaimanLipi_22-02-2012.ttf') format('truetype');
       font-display: swap;
     }
@@ -15,7 +15,7 @@
     body {
       background: #fff;
       color: #1a1a1a;
-      font-family: 'Kalpurush', sans-serif;
+      font-family: 'SolaimanLipi', sans-serif;
       padding-top: 72px;
     }
     #navbar {
