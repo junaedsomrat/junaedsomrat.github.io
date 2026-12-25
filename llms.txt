@@ -4,6 +4,7 @@
 
 ## Blog Posts
 <!-- AUTO_BLOG_LIST -->
+- [পরীক্ষার খাতা মূল্যায়ন বিষয়ক মন্তব্য](https://junaedsomrat.github.io/blog/Comments-on-exam-paper-evaluation.html)
 - [শুরুটা হোক এখান থেকেই](https://junaedsomrat.github.io/blog/Let_s_start_from_here.html)
 
 ## About
